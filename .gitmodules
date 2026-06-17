@@ -1,0 +1,4 @@
+
+[submodule "my-first-contract"]
+	path = my-first-contract
+	url = ./my-first-contract
